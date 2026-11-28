@@ -1,4 +1,4 @@
-# Project Highlander Gen3 (BETA)
+# Project Highlander Gen3
 
 Project Highlander for the **Gen 3 games of G1R Deluxe**: **FireRed, LeafGreen, Ruby, Sapphire and Emerald**.
 
@@ -6,13 +6,10 @@ A modern Start Menu, PC, Party, Bag and Pokédex upgrades, quality-of-life optio
 
 **Hub:** `Options → PROJECT HIGHLANDER`
 
-> [!IMPORTANT]
-> **This is a BETA.** Everything has been tested, but not on every save, route and game combination. Back up your saves before installing and please report anything odd (see [Reporting issues](#reporting-issues)).
-
 > [!NOTE]
 > Project Highlander Gen3 only runs in the five Gen 3 games. For Red / Blue / Yellow / Gold / Silver / Crystal, use [Project Highlander Gen1+2](https://github.com/Waifu4Life/Project-Highlander-Gen1-2), a separate mod.
 
-**Current release:** 1.96.0 (BETA)
+**Current release:** 1.97.0
 **Requires:** G1R Deluxe 0.3.89 or newer (built against 0.3.97)
 
 ---
@@ -103,6 +100,7 @@ These run whenever the matching screen or event is in play. There is no toggle.
 | Options | When Box Exclusive is On, **Button Mode** is locked on **LR**, so L and R always work as L and R. |
 | Shops | After becoming the Champion, Lilycove Dept. Store 2F (Ruby / Sapphire / Emerald) and the Celadon Dept. Store stone clerk (FireRed / LeafGreen) also sell Metal Coat, King's Rock, Dragon Scale and Up-Grade at $20,000 each. |
 | Launch | The game window takes focus when launched from a frontend, Playnite or a shortcut. |
+| See amount of steps required for an Egg to hatch  | In the status of in Egg from the party menu, see the amount of steps required for it to hatch.
 
 ---
 
