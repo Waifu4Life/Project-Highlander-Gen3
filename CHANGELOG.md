@@ -1,5 +1,11 @@
 # Project Highlander Gen3 — Changelog
 
+## 1.97.0
+- NEW: EGG STEPS LEFT (all five games, always on). An Egg's summary page now shows "Steps left: N"
+  under its memo: how many steps you still have to walk before it hatches. It counts the same way
+  the game does, including Emerald's Flame Body / Magma Armor halving. Eggs only count down while
+  they are in the party.
+
 ## 1.96.0
 - EXTRA TYPES: the extra Nurse Joy who gives the Fairy TMs now stands on the floor just right of the
   PC, instead of on top of the counter. FireRed/LeafGreen: right of the PC in all 7 Pokémon Centers.
